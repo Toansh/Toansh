@@ -52,6 +52,14 @@ I am a Senior Tech Lead and Systems Architect with 12+ years of experience engin
 - **Observability & Fault Tolerance:** Full W3C TraceContext propagation across HTTP and Kafka headers via OpenTelemetry, paired with Resilience4j circuit breaking.
 - **Production Testing:** End-to-end integration test suite running on live PostgreSQL 16 and Kafka KRaft Testcontainers.
 
+### 📊 [rag-eval-harness](https://github.com/Toansh/rag-eval-harness)
+> **Production RAG evaluation and benchmarking platform featuring pgvector hybrid search (HNSW + FTS), Reciprocal Rank Fusion (RRF), and LLM-as-a-judge.**
+
+- **Hybrid Dense + Sparse Search:** Merges pgvector HNSW cosine distance with PostgreSQL full-text search (GIN tsvector) via Reciprocal Rank Fusion ($k=60$), delivering +12.2% NDCG@5 and +10.2% Hit Rate@5 uplift over pure dense search.
+- **LLM-as-a-Judge Evaluation Triad:** Automated evaluation of Context Relevance, Groundedness/Faithfulness, and Answer Relevance with structured schema outputs and hallucination detection.
+- **Comprehensive IR Metrics:** Native vector implementations of NDCG@K, MRR (Mean Reciprocal Rank), Precision@K, and Recall@K.
+- **Production Benchmarking:** Sub-25ms p50 latency profiling, percentile distributions (p50/p95/p99), and token cost attribution.
+
 ---
 
 ## 🛠️ Technical Competency
